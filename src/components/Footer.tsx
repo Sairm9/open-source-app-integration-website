@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="flex items-center gap-6 text-sm text-slate-400">
           <Link to="/apps" className="hover:text-white transition-colors">App directory</Link>
           <Link to="/community" className="hover:text-white transition-colors">Community</Link>
-          <a href="https://github.com" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
+          <a href="https://github.com/Sairm9/open-source-app-integration-website" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
             Source
           </a>
         </div>

@@ -60,7 +60,7 @@ export default function Navbar() {
             );
           })}
           <a
-            href="https://github.com"
+            href="https://github.com/Sairm9/open-source-app-integration-website"
             target="_blank"
             rel="noreferrer"
             className="ml-2 rounded-md border border-emerald-400/40 bg-emerald-400/10 px-3.5 py-2 text-sm font-medium text-emerald-300 hover:bg-emerald-400/20 transition-colors"
